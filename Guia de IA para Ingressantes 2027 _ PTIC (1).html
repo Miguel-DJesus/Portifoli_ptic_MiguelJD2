@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Guia de IA para Ingressantes 2027 | PTIC</title>
+<style>
+:root{--bg:#fbf7f0;--card:#ffffff;--ink:#1f2433;--mute:#5b6275;--a:#3b3fd1;--b:#e4572e;--line:#e6dfd2;--ph:#fff1a8;--phi:#5a4700;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14151c;--card:#1d1f2b;--ink:#eceaf5;--mute:#a4a8bd;--a:#8e91ff;--b:#ff8a63;--line:#2e3142;--ph:#4a3d00;--phi:#ffe27a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14151c;--card:#1d1f2b;--ink:#eceaf5;--mute:#a4a8bd;--a:#8e91ff;--b:#ff8a63;--line:#2e3142;--ph:#4a3d00;--phi:#ffe27a;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+header{padding:64px 0 40px;border-bottom:3px solid var(--a)}
+.tag{font:600 13px/1 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--b)}
+h1{font:800 clamp(32px,6vw,52px)/1.1 Georgia,"Times New Roman",serif;margin:14px 0}
+h2{font:700 clamp(26px,4vw,34px)/1.2 Georgia,serif;margin:0 0 6px;color:var(--a)}
+h3{font-size:18px;margin:0 0 6px}
+p{margin:0 0 12px}
+.sub{color:var(--mute);max-width:620px}
+nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+nav a{padding:7px 14px;border:1px solid var(--line);border-radius:99px;text-decoration:none;color:var(--ink);font-size:14px;background:var(--card)}
+section{padding:48px 0 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.card.a{border-top:4px solid var(--a)}.card.b{border-top:4px solid var(--b)}
+.card p{color:var(--mute);margin:0;font-size:15px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;min-width:560px}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);font-size:15px;vertical-align:top}
+th{background:var(--a);color:#fff}
+th:last-child{background:var(--b)}
+td:first-child{font-weight:700}
+ol.flow{list-style:none;padding:0;margin:18px 0;display:grid;gap:12px}
+ol.flow li{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--b);border-radius:10px;padding:12px 16px}
+.pill{display:inline-block;font:600 12px ui-monospace,Menlo,monospace;background:var(--a);color:#fff;border-radius:6px;padding:2px 8px;margin-right:6px}
+ul.ck{padding-left:20px;color:var(--mute);margin:0}
+ul.ck li{margin-bottom:6px}
+ul.ck b{color:var(--ink)}
+.letter{background:var(--card);border:1px dashed var(--b);border-radius:14px;padding:22px 24px;margin-top:16px;font-family:Georgia,serif}
+.ph{background:var(--ph);color:var(--phi);padding:1px 6px;border-radius:4px;font-family:system-ui,sans-serif;font-size:.9em}
+.quote{border-left:5px solid var(--a);padding:10px 18px;margin:18px 0;font:italic 20px/1.4 Georgia,serif}
+.decl{background:var(--ink);color:var(--bg);border-radius:14px;padding:24px;margin-top:16px}
+.decl .ph{background:var(--b);color:#fff}
+.decl h3{color:var(--bg)}
+.src{padding-left:20px;font-size:15px;color:var(--mute)}.src li{margin-bottom:10px;word-break:break-word}.src a{color:var(--a)}
+footer{padding:36px 0 56px;color:var(--mute);font-size:14px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="tag">Tutorial digital · PTIC · Ingressantes 2027</div>
+<h1>IA tradicional ou generativa? Entenda a diferença antes da primeira aula</h1>
+<p class="sub">Um guia direto para quem vai começar o curso de Desenvolvimento de Sistemas: o que cada tipo de IA faz, como a IA generativa funciona e como usá-la sem cair em armadilhas.</p>
+<p class="sub">Por Miguel de Jesus · 1º DS</p>
+<nav><a href="#t1">Tema 1</a><a href="#t2">Tema 2</a><a href="#carta">Carta</a><a href="#decl">Declaração de uso de IA</a></nav>
+</div></header>
+
+<main class="wrap">
+<section id="t1">
+<div class="tag">Tema 1</div>
+<h2>Diferenças entre IA tradicional e IA generativa</h2>
+
+<h3>O que é IA tradicional?</h3>
+<p>É a IA que <b>analisa dados que já existem</b> para reconhecer padrões, classificar itens ou prever resultados. Ela costuma ser treinada para uma tarefa específica (detectar fraude, filtrar spam) e responde com algo delimitado: uma categoria, uma nota, um valor ou uma decisão.</p>
+<h3>O que é IA generativa?</h3>
+<p>É a IA que <b>produz conteúdo novo</b> (texto, imagem, áudio, vídeo, código) a partir de uma instrução escrita, o <i>prompt</i>. Ela aprende com enormes volumes de dados e gera algo inédito que segue os padrões que aprendeu.</p>
+
+<div class="grid">
+<div class="card a"><h3>Características da IA tradicional</h3>
+<ul class="ck"><li>Foco em analisar e prever</li><li>Tarefa específica e bem definida</li><li>Costuma usar dados estruturados e rotulados</li><li>Saída restrita (classe, número, decisão)</li><li>Resultado mais fácil de auditar</li></ul></div>
+<div class="card b"><h3>Características da IA generativa</h3>
+<ul class="ck"><li>Foco em criar conteúdo</li><li>Uso amplo, guiado por linguagem natural</li><li>Treinada com volumes massivos de dados</li><li>Saída aberta e variável a cada resposta</li><li>Exige revisão humana do resultado</li></ul></div>
+</div>
+
+<div class="grid">
+<div class="card a"><h3>Exemplos: IA tradicional</h3>
+<ul class="ck"><li><b>Streaming:</b> recomenda filmes e músicas</li><li><b>Bancos:</b> bloqueia transações suspeitas</li><li><b>E-mail:</b> separa spam da caixa de entrada</li><li><b>Mapas:</b> estima trânsito e tempo de viagem</li><li><b>Celular:</b> desbloqueio por reconhecimento facial</li></ul></div>
+<div class="card b"><h3>Exemplos: IA generativa</h3>
+<ul class="ck"><li><b>Assistentes de texto:</b> escrevem, resumem e explicam</li><li><b>Geradores de imagem:</b> criam ilustrações a partir de descrições</li><li><b>Assistentes de código:</b> sugerem e explicam programas</li><li><b>Música e voz:</b> criam trilhas e narrações</li><li><b>Tradução e adaptação:</b> reescrevem para outros públicos</li></ul></div>
+</div>
+
+<h3>Comparação</h3>
+<div class="scroll"><table>
+<tr><th>Critério</th><th>IA tradicional</th><th>IA generativa</th></tr>
+<tr><td>Objetivo</td><td>Analisar, classificar, prever</td><td>Criar conteúdo novo</td></tr>
+<tr><td>Saída</td><td>Categoria, número ou decisão</td><td>Texto, imagem, áudio, vídeo, código</td></tr>
+<tr><td>Dados</td><td>Específicos da tarefa, muitas vezes rotulados</td><td>Volumes enormes, em grande parte sem rótulos</td></tr>
+<tr><td>Flexibilidade</td><td>Faz uma coisa e faz bem</td><td>Serve para muitas tarefas</td></tr>
+<tr><td>Previsibilidade</td><td>Mais estável entre execuções</td><td>Pode variar a cada resposta</td></tr>
+<tr><td>Risco típico</td><td>Erro de classificação e viés nos dados</td><td>Informação inventada, viés e uso indevido</td></tr>
+</table></div>
+</section>
+
+<section id="t2">
+<div class="tag">Tema 2</div>
+<h2>Fundamentos da IA generativa</h2>
+<h3>Conceito</h3>
+<p>IA generativa é um conjunto de modelos de aprendizado profundo capazes de gerar conteúdo original. Ela não “consulta uma resposta pronta”: constrói a resposta com base em padrões estatísticos aprendidos no treinamento.</p>
+
+<h3>Como ela cria conteúdo</h3>
+<ol class="flow">
+<li><span class="pill">1</span><b>Treinamento:</b> o modelo analisa grandes quantidades de exemplos e aprende como as coisas costumam se relacionar.</li>
+<li><span class="pill">2</span><b>Prompt:</b> sua instrução é quebrada em pedaços chamados <i>tokens</i> e convertida em números.</li>
+<li><span class="pill">3</span><b>Textos e códigos:</b> modelos de linguagem calculam, passo a passo, qual é o próximo token mais adequado ao contexto.</li>
+<li><span class="pill">4</span><b>Imagens e áudios:</b> muitos modelos partem de “ruído” e o refinam gradualmente até formar uma imagem ou som coerente com o pedido (modelos de difusão).</li>
+</ol>
+
+<h3>Ferramentas disponíveis hoje</h3>
+<div class="grid">
+<div class="card a"><h3>Texto e pesquisa</h3><p>Claude, ChatGPT, Gemini, Copilot</p></div>
+<div class="card a"><h3>Programação</h3><p>GitHub Copilot, Cursor, Claude Code</p></div>
+<div class="card b"><h3>Imagem e design</h3><p>Midjourney, Adobe Firefly</p></div>
+<div class="card b"><h3>Áudio e vídeo</h3><p>Suno, Veo</p></div>
+</div>
+<p class="sub">As ferramentas mudam rápido: confira sempre a lista atual antes de citar uma delas.</p>
+
+<div class="grid">
+<div class="card a"><h3>Benefícios</h3>
+<ul class="ck"><li><b>Produtividade:</b> rascunhos, resumos e protótipos mais rápidos</li><li><b>Estudo:</b> explicações sob demanda</li><li><b>Criatividade:</b> mais ideias para projetos</li><li><b>Acessibilidade:</b> tradução e adaptação de conteúdo</li></ul></div>
+<div class="card b"><h3>Limitações e riscos</h3>
+<ul class="ck"><li><b>Alucinações:</b> respostas erradas ditas com confiança</li><li><b>Vieses:</b> reproduzem distorções dos dados</li><li><b>Privacidade:</b> risco ao digitar dados sensíveis</li><li><b>Desinformação e plágio:</b> deepfakes e cópia sem autoria</li></ul></div>
+</div>
+
+<h3>Uso ético e responsável</h3>
+<ul class="ck">
+<li><b>Confira:</b> valide fatos e fontes antes de usar ou publicar.</li>
+<li><b>Seja transparente:</b> declare o uso de IA nos trabalhos.</li>
+<li><b>Proteja dados:</b> nunca coloque senhas ou informações pessoais nos prompts.</li>
+<li><b>Mantenha a autoria:</b> a IA é apoio, não substitui o seu raciocínio.</li>
+<li><b>Respeite direitos autorais:</b> não copie o trabalho dos outros.</li>
+</ul>
+</section>
+
+<section id="carta">
+<div class="tag">Portfólio</div>
+<h2>Carta para quem chega em 2027</h2>
+<p class="sub">Os trechos em amarelo precisam ser escritos por você, com base na sua experiência real na disciplina.</p>
+<div class="letter">
+<p>Olá! Eu sou Miguel de Jesus, aluno do 1º DS, e quero te contar como é a disciplina de P.T.I.C. (Projetos de Tecnologia da Informação e Comunicação).</p>
+<p><b>Como funciona:</b> ao longo do ano, aprendemos quatro temas, nesta ordem: Excel, normas ABNT, banco de dados e Inteligência Artificial. Os que mais gostei foram banco de dados e Excel. Acredito que vou levá-los para a vida toda, porque o mercado de trabalho pede exatamente essas habilidades, o que não torna os outros temas menos importantes. Gostei do ano inteiro e, mesmo tendo ficado doente durante boa parte das aulas, senti que colhi os frutos de cada dia de ensino.</p>
+<p><b>Três conselhos:</b></p>
+<ol>
+<li><b>Não desanime com a dificuldade.</b> A disciplina é difícil, mas com pequenos esforços a gente se adapta e avança. Eu costumava deixar vários trabalhos acumularem e, depois, ficava correndo contra o tempo para terminar, desejando que as coisas fossem um pouco mais fáceis. Se isso acontecer com você, não desanime: dá para se recuperar.</li>
+<li><b>Organize-se.</b> Faça um planejamento e estude em casa sempre que puder. Os próprios professores e coordenadores nos deixavam ter a nossa própria agenda: isso dá mais responsabilidade, mas também cobra mais. Por isso, precisei começar a me organizar para estudar.</li>
+<li><b>Esforce-se, mesmo sem “dom”.</b> Às vezes você pode sentir que não leva jeito para o curso, mas com dedicação dá para superar qualquer obstáculo. Percebi que, para algumas pessoas, a parte de sistemas era mais fácil, enquanto para mim era mais difícil: eu não aprendia no mesmo ritmo e tinha que me esforçar em dobro.</li>
+</ol>
+<div class="quote">“Não desanime se, no começo, você tiver poucos colegas por perto: logo isso melhora.”</div>
+<p><span class="ph">Sou muito grato por ter tido um ano de aula com um professor tão dedicado, que me ensinou tanto. Como adoraria ter mais aulas com ele, deixo aqui um conselho: aproveitem cada segundo com os seus professores e absorvam todo o conhecimento que eles têm a oferecer. Porém, acima de tudo, não percam a própria essência nem o seu modo particular de agir e fazer as coisas. Em um mundo cada vez mais dominado por máquinas e repetições, o que torna a vida verdadeiramente bonita são as formas independentes e altruístas de ser.</span></p>
+<p>Boa sorte e bem-vindo(a)!<br>Miguel de Jesus</p>
+</div>
+</section>
+
+<section id="decl">
+<div class="tag">Transparência</div>
+<h2>Declaração de uso de IA</h2>
+<div class="decl">
+<p>Neste trabalho usei <b>Claude (Sonnet 5.5, Anthropic)</b> para <span class="ph">pesquisar conceitos e estruturar o tutorial digital</span>, e <span class="ph">conferi a precisão das definições e a fidelidade da minha carta pessoal</span>, <span class="ph">na etapa de validação e edição final</span>, <span class="ph">comparando com fontes confiáveis e com o meu rascunho original</span>, no período de <b>30 de novembro de 2026</b>.</p>
+<p>Autor(a): Miguel de Jesus</p>
+</div>
+</section>
+<section id="fontes">
+<div class="tag">Referências</div>
+<h2>Fontes consultadas</h2>
+<ol class="src">
+<li>IBM. <b>What is generative AI?</b> IBM Think. Disponível em: <a href="https://www.ibm.com/think/topics/generative-ai" target="_blank" rel="noopener">https://www.ibm.com/think/topics/generative-ai</a>. Acesso em: 30 nov. 2026.</li>
+<li>IBM. <b>Generative AI vs. predictive AI: what’s the difference?</b> IBM Think. Disponível em: <a href="https://www.ibm.com/blog/generative-ai-vs-predictive-ai-whats-the-difference/" target="_blank" rel="noopener">https://www.ibm.com/blog/generative-ai-vs-predictive-ai-whats-the-difference/</a>. Acesso em: 30 nov. 2026.</li>
+<li>IBM. <b>What is machine learning?</b> IBM Think. Disponível em: <a href="https://www.ibm.com/think/topics/machine-learning" target="_blank" rel="noopener">https://www.ibm.com/think/topics/machine-learning</a>. Acesso em: 30 nov. 2026.</li>
+<li>IBM. <b>What is a generative model?</b> IBM Think. Disponível em: <a href="https://www.ibm.com/think/topics/generative-model" target="_blank" rel="noopener">https://www.ibm.com/think/topics/generative-model</a>. Acesso em: 30 nov. 2026.</li>
+<li>UN NEWS. <b>UNESCO calls for regulations on AI use in schools</b>. 2023. Disponível em: <a href="https://news.un.org/en/story/2023/09/1140477" target="_blank" rel="noopener">https://news.un.org/en/story/2023/09/1140477</a>. Acesso em: 30 nov. 2026.</li>
+</ol>
+</section>
+</main>
+
+<footer><div class="wrap">Página sem imagens de terceiros. Referências na seção “Fontes consultadas”.</div></footer>
+</body>
+</html>
